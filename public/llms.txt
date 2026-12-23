@@ -8,6 +8,7 @@
 - Full Stack Software Engineering Intern at GWL: built tools for coordinating multiple clients across B2B freight and drayage.
 - Co-building a logistics startup focused on OCR with a Meta software engineer (paused).
 - Built payment credit software for a high school processing $14.8K/yr across 5,600+ transactions and 1,000+ users.
+- Arbitrage traded CS:GO skins at age 13, making $5K+ through market information and pricing displacement.
 
 ## Projects
 

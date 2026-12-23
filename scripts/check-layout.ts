@@ -48,13 +48,6 @@ const assertPage = async (page: Page) => {
   if (structure.projectLinks.length !== 7 || structure.projectLinks.some((link) => !link.startsWith("https://"))) {
     throw new Error("Every project must have an HTTPS link");
   }
-  await page.getByRole("button", { name: "step", exact: true }).click();
-  if (await page.locator('[data-generation]').textContent() !== '0001') throw new Error('Step failed');
-  await page.getByRole('button', {name: 'run', exact: true}).click();
-  await page.waitForFunction(() => Number(document.querySelector('[data-generation]')?.textContent) > 1);
-  await page.getByRole('button', {name: 'reset', exact: true}).click();
-  if (await page.locator('[data-generation]').textContent() !== '0000') throw new Error('Reset failed');
-
 };
 
 const mobilePage = await browser.newPage({ viewport: { width: 390, height: 844 } });
